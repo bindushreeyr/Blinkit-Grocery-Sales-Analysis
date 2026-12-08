@@ -1,5 +1,9 @@
 # Blinkit Grocery Sales Analysis Dashboard
 
+## Dashboard Preview
+
+![Blinkit Sales Dashboard](dashboard.png)
+
 ## Project Overview
 This project analyzes grocery sales data using Microsoft Excel to understand sales performance across product categories, outlet types, outlet sizes and location tiers.
 
