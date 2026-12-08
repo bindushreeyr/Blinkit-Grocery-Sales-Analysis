@@ -31,8 +31,32 @@ This project analyzes grocery sales data using Microsoft Excel to understand sal
 - Sales by Outlet Size
 - Interactive slicers for filtering
 
-## Business Value
-The dashboard helps users explore sales performance, identify major revenue contributors and investigate opportunities for business improvement.
+## Business Insights
+
+### 1. Outlet Type Performance
+Supermarket Type 1 generated ₹1,29,17,342.26 in sales, making it the largest sales contributor among outlet types.
+
+**Business Recommendation:** Investigate its product mix and operating practices to understand its strong sales contribution.
+
+### 2. Product Category Performance
+Fruits and Vegetables generated ₹28,20,059.82 in sales, making it a leading product category.
+
+**Business Recommendation:** Monitor customer demand and maintain sufficient stock to avoid stockouts.
+
+### 3. Outlet Size Analysis
+Medium-sized outlets generated ₹1,18,82,249.64 in sales, contributing the highest sales among outlet sizes.
+
+**Business Recommendation:** Study their performance and identify practices that could benefit other outlet sizes.
+
+### 4. Location Tier Analysis
+Tier 3 locations generated ₹76,36,752.63 in sales, contributing the highest sales among location tiers.
+
+**Business Recommendation:** Investigate customer demand and outlet characteristics in Tier 3 locations.
+
+### 5. Low-Performing Product Category
+Seafood generated ₹1,48,868.22 in sales, making it the lowest-selling category.
+
+**Business Recommendation:** Investigate customer demand, product availability and inventory levels before making changes.
 
 ## Project Files
 - `Blinkit_Sales_Dashboard.xlsx` – Excel analysis and dashboard.
