@@ -39,4 +39,4 @@ The dashboard helps users explore sales performance, identify major revenue cont
 - `Dashboard_Screenshots/` – Dashboard preview images.
 
 ## Author
-Bindu Shree Y R
+Bindushree Y R
