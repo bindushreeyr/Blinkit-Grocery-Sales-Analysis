@@ -3,6 +3,12 @@
 ## Project Overview
 This project analyzes grocery sales data using Microsoft Excel to understand sales performance across product categories, outlet types, outlet sizes and location tiers.
 
+## Dataset Source
+
+The dataset used for this project was sourced from Kaggle.
+
+**Source:** [Blinkit Data Analysis – Kaggle](https://www.kaggle.com/code/roomil/blinkit-data-analysis/input)
+
 ## Objectives
 - Analyze overall sales performance.
 - Identify top-performing product categories.
